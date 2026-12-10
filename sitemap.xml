@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://tradeeconomynews.co.kr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-1.jpg</image:loc>
+      <image:title>11월 수출 1,216억 달러 사상 최대…누적 1조 달러 세계 4번째</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-2.jpg</image:loc>
+      <image:title>반도체 비중 51.8% 첫 돌파…‘단가의 시대’에서 ‘물량의 시대’로</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-3.jpg</image:loc>
+      <image:title>대미 흑자 1,200억 달러…‘과잉생산 관세’ 25% 인상 카드</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-4.jpg</image:loc>
+      <image:title>대중 수출 306억 달러 첫 300억 돌파…아세안도 역대 최대</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-5.jpg</image:loc>
+      <image:title>K-소비재 500억 달러 눈앞…화장품·농식품이 끈다</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-6.jpg</image:loc>
+      <image:title>무역 2조 달러는 내년으로…‘반도체 없이 버티는 힘’ 과제</image:title>
+    </image:image>
+  </url>
+</urlset>
