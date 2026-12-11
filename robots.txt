@@ -8,3 +8,5 @@ User-agent: Daumoa
 Allow: /
 
 Sitemap: https://tradeeconomynews.co.kr/sitemap.xml
+
+#DaumWebMasterTool:7802f80ca3fb543ff0d5b15929f8a137694fce55a212857fd14914ee834095f2
