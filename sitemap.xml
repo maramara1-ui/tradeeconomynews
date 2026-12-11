@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tradeeconomynews.co.kr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-8.jpg</image:loc>
+      <image:title>CBAM 인증서·PPWR·EUDR…EU ‘겹규제’에 수출기업 비상</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://tradeeconomynews.co.kr/images/trade-7.jpg</image:loc>
       <image:title>바이어가 보는 장부…전통식품 수출기업의 성실경영</image:title>
