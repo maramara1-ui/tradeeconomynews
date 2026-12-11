@@ -296,12 +296,89 @@
   .ft .topline span { color: #7E9CB9; font-weight: 400; }
 
 </style>
+<script>
+/* ── 발행 호수 자동 표기 (창간일 2026-12-10 = 제1호, Asia/Seoul 기준 매일 +1) ──
+   data-issue            → 제N호
+   data-issue="vol"      → VOL.N
+   data-issue="pair"     → 제N호 · VOL.N
+   data-issue-date="YYYY-MM-DD" → 그 발행일 기준 호수 (없으면 오늘)
+   data-today            → 오늘 날짜 (2026년 12월 12일 토요일)
+   data-today="short"    → 오늘 날짜 (2026년 12월 12일)
+   ─────────────────────────────────────────────────────────────────── */
+(function () {
+  var FIRST = Date.UTC(2026, 11, 10), DAY = 86400000;
+  function kstDay(d) {
+    var k = new Date(d.getTime() + 9 * 3600000);
+    return Date.UTC(k.getUTCFullYear(), k.getUTCMonth(), k.getUTCDate());
+  }
+  function parseDay(s) {
+    var m;
+    if (!s) return null;
+    if ((m = /(\d{4})-(\d{1,2})-(\d{1,2})/.exec(s))) return Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    if ((m = /(\d{4})년\s*(\d{1,2})월\s*(\d{1,2})일/.exec(s))) return Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    return null;
+  }
+  function issueNo(dateStr) {
+    var base = parseDay(dateStr);
+    if (base === null) base = kstDay(new Date());
+    var n = Math.round((base - FIRST) / DAY) + 1;
+    return n < 1 ? 1 : n;
+  }
+  function issueText(mode, dateStr) {
+    var n = issueNo(dateStr);
+    if (mode === "vol") return "VOL." + n;
+    if (mode === "pair") return "제" + n + "호 · VOL." + n;
+    return "제" + n + "호";
+  }
+  function todayText(mode) {
+    var k = new Date(Date.now() + 9 * 3600000);
+    var w = ["일", "월", "화", "수", "목", "금", "토"][k.getUTCDay()];
+    var s = k.getUTCFullYear() + "년 " + (k.getUTCMonth() + 1) + "월 " + k.getUTCDate() + "일";
+    return mode === "short" ? s : s + " " + w + "요일";
+  }
+  function fill(root) {
+    var r = root || document, list, i, el, t, p, w, hit, box, m, ctx;
+    list = r.querySelectorAll("[data-issue]");
+    for (i = 0; i < list.length; i++) {
+      el = list[i];
+      el.textContent = issueText(el.getAttribute("data-issue") || "", el.getAttribute("data-issue-date"));
+    }
+    list = r.querySelectorAll("[data-today]");
+    for (i = 0; i < list.length; i++) {
+      el = list[i];
+      el.textContent = todayText(el.getAttribute("data-today"));
+    }
+    /* 예전 표기('창간호')가 남아 있으면 기사 발행일(또는 오늘) 기준 호수로 바꾼다 */
+    if (!document.body) return;
+    w = document.createTreeWalker(r === document ? document.body : r, NodeFilter.SHOW_TEXT, null);
+    hit = [];
+    while ((t = w.nextNode())) {
+      p = t.parentNode;
+      if (!p || /^(SCRIPT|STYLE|TITLE)$/.test(p.nodeName)) continue;
+      if (/^\s*창간호(\s*[·⋅]\s*VOL\.?\s*\d+)?\s*$/.test(t.nodeValue)) hit.push(t);
+    }
+    for (i = 0; i < hit.length; i++) {
+      t = hit[i];
+      ctx = null;
+      box = t.parentNode.closest ? t.parentNode.closest(".lead-by, .meta, .byline, .mv-meta, .m-meta, .modal-byline") : null;
+      if (box && (m = /(\d{4}-\d{2}-\d{2})/.exec(box.textContent))) ctx = m[1];
+      t.nodeValue = issueText("", ctx);
+    }
+  }
+  window.issueNo = issueNo;
+  window.issueText = issueText;
+  window.issueLabel = function (dateStr) { return issueText("", dateStr); };
+  window.renderIssueMarks = fill;
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { fill(); });
+  else fill();
+})();
+</script>
 </head>
 <body class="">
 
 <div class="util">
   <div class="wrap">
-    <span>2026년 12월 11일 금요일 · 창간호 VOL.1</span>
+    <span><span data-today>2026년 12월 11일 금요일</span> · <span data-issue="pair">제2호 · VOL.2</span></span>
     <span>11월 수출 <b>1,216억 달러</b> · 반도체 비중 <b>51.8%</b> · 누적 무역 <b>1조 달러</b></span>
     <span>발행 무역경제신문</span>
   </div>
@@ -398,10 +475,10 @@
 
 <footer class="ft">
   <div class="wrap">
-    <div class="topline"><span>무역경제신문 · TRADE ECONOMY NEWS</span><span>무역·수출·글로벌 시장 전문지 · 2026년 12월 11일 금요일</span></div>
+    <div class="topline"><span>무역경제신문 · TRADE ECONOMY NEWS</span><span>무역·수출·글로벌 시장 전문지 · <span data-today>2026년 12월 11일 금요일</span></span></div>
 
     <div class="f-links">
-      <button onclick="showInfo('매체 소개','무역경제신문은(는) 무역·수출·글로벌 시장 분야의 현장과 정책, 시장의 변화를 사실 확인을 바탕으로 전하는 인터넷 전문신문입니다. 창간호는 2026년 12월 11일 금요일 발행되었고, 편집국은 류황렬 기자와 외부 필진으로 운영됩니다.')">매체 소개</button>
+      <button onclick="showInfo('매체 소개','무역경제신문은(는) 무역·수출·글로벌 시장 분야의 현장과 정책, 시장의 변화를 사실 확인을 바탕으로 전하는 인터넷 전문신문입니다. 2026년 12월 10일 창간했고, 편집국은 류황렬 기자와 외부 필진으로 운영됩니다.')">매체 소개</button>
       <button onclick="showInfo('기사제보·고충처리','기사 제보와 정정보도·반론 요청은 제보 창구 또는 이메일로 접수합니다. 접수된 고충은 접수일로부터 3일 이내에 처리 결과를 안내하며, 사실과 다른 보도가 확인되면 정정·반론 보도를 기사와 같은 지면에 게재합니다.')">기사제보·고충처리</button>
       <button onclick="showInfo('고충처리인','이 매체의 고충처리인은 발행인 겸 편집인 이영주입니다. 고충처리인은 보도로 인한 권익 침해와 명예훼손, 정정보도 요청을 접수·조사하고 처리 결과를 요청인에게 통지합니다. 연락처는 이메일 press@tradeeconomynews.co.kr 이며, 우편은 발행소로 보내 주시면 됩니다. 접수 시 기사 제목·보도 일시·문제가 된 부분과 요청 내용을 적어 주시면 처리가 빠릅니다.')">고충처리인 이영주</button>
       <button onclick="showInfo('편집윤리강령','무역경제신문은(는) 사실 확인과 출처 명시, 정정보도와 반론권 보장, 광고와 기사의 명확한 구분을 편집의 기본 원칙으로 삼습니다. 인용 보도 시 원 출처를 밝히고, 취재원 보호와 이해관계 회피를 지킵니다. 이해관계가 있는 기사의 작성·편집은 배제하며, 외부 필진의 기고 역시 같은 기준으로 검증합니다. 생성형 AI는 취재 보조와 교정에만 쓰고, 사실 확인과 기사 작성의 책임은 편집국이 집니다.')">편집윤리강령</button>
@@ -471,12 +548,12 @@ function bodyHTML(body) {
 function openArticle(id) {
   const a = DATA.articles.find(x => x.id === id);
   if (!a) return;
-  document.getElementById("mv-kicker").textContent = a.cat + " · 창간호";
+  document.getElementById("mv-kicker").textContent = a.cat + " · " + issueLabel(a.date);
   document.getElementById("mv-title").textContent = a.title;
   document.getElementById("mv-dek").textContent = a.summary || "";
   document.getElementById("mv-meta").innerHTML =
     '<span class="by" style="white-space:nowrap">' + esc(a.author) + '</span><span class="dot">·</span>' +
-    '<span>입력 ' + esc(a.date.replace(/-/g, '.')) + '</span><span class="dot">·</span><span>창간호</span>';
+    '<span>입력 ' + esc(a.date.replace(/-/g, '.')) + '</span><span class="dot">·</span><span>' + issueLabel(a.date) + '</span>';
   document.getElementById("mv-sign").style.display = "flex";
   document.getElementById("mv-sign-who").textContent = a.author;
   document.getElementById("mv-fig").style.display = "";
