@@ -373,6 +373,20 @@
   else fill();
 })();
 </script>
+<style>/* ── 전체 기사 목록 (1면 하단) ─────────────────────── */
+  .allnews { padding: 26px 0 34px; margin-top: 26px; border-top: 1px solid var(--line); }
+  .allnews h2 { font-family: var(--head); font-size: 20px; margin: 0 0 4px; letter-spacing: -.02em; }
+  .allnews .an-sub { font-size: 12.5px; color: var(--muted); margin: 0 0 12px; }
+  .allnews h3 { font-size: 11.5px; letter-spacing: .12em; color: var(--accent);
+                font-weight: 800; margin: 18px 0 4px; text-transform: uppercase; }
+  .allnews ul { list-style: none; margin: 0; padding: 0; }
+  @media (min-width: 760px) { .allnews ul { columns: 2; column-gap: 32px; } }
+  .allnews li { border-bottom: 1px solid var(--line); padding: 8px 0; font-size: 14px;
+                line-height: 1.5; break-inside: avoid; }
+  .allnews li a { display: block; }
+  .allnews li a:hover { color: var(--accent); }
+  .allnews li .d { color: var(--muted); font-size: 11.5px; margin-left: 6px; white-space: nowrap; }
+</style>
 </head>
 <body class="">
 
@@ -417,14 +431,14 @@
     <section id="front">
       <div class="p1">
         <div class="p1main">
-          <a class="art hero" href="#trade-13" data-open="trade-13"><img src="images/trade-13.jpg" alt="무역휴전 26일 남기고…희토류가 미중 회담의 열쇠로"><div class="ov"><span class="kk"><span class="pill">1면 톱</span>통상·관세</span><h2>무역휴전 26일 남기고…희토류가 미중 회담의 열쇠로</h2><span class="by">류황렬 기자 · 입력 2026-12-15 13:50</span></div></a>
+          <a class="art hero" href="articles/trade-13.html" data-open="trade-13"><img src="images/trade-13.jpg" alt="무역휴전 26일 남기고…희토류가 미중 회담의 열쇠로"><div class="ov"><span class="kk"><span class="pill">1면 톱</span>통상·관세</span><h2>무역휴전 26일 남기고…희토류가 미중 회담의 열쇠로</h2><span class="by">류황렬 기자 · 입력 2026-12-15 13:50</span></div></a>
           <p class="p1deck">트럼프 대통령과 시진핑 주석이 15일 G20 만찬에서 회동해 내년 1월 10일 만료되는 무역휴전 연장을 논의한다. 미국은 중국의 희토류 추가 수출 통제 재유예를 설득하고 있고, 중국 밖 이트륨 가격은 중국 내의 100배를 웃돈다.</p>
           <div class="p1ex"><p>휴전 연장 여부는 관세율보다 예측 가능성의 문제다. 만료를 앞두고 협상이 결렬되면 대중 수출과 중국산 중간재를 쓰는 국내 기업의 원가 계산이 다시 흔들린다.</p></div>
         </div>
 
         <div class="p1side">
           <div class="gtitle">GLOBAL ISSUE <span>오늘의 이슈</span></div>
-<a class="art gitem" href="#trade-7" data-open="trade-7"><div><span class="rg">품목 · 12.10 10:55</span><h4>바이어가 보는 장부…전통식품 수출기업의 성실경영</h4></div><span class="gm">→</span></a><a class="art gitem" href="#trade-1" data-open="trade-1"><div><span class="rg">수출입 · 12.10 09:40</span><h4>11월 수출 1,216억 달러 사상 최대…누적 1조 달러 세계 4번째</h4></div><span class="gm">→</span></a><a class="art gitem" href="#trade-2" data-open="trade-2"><div><span class="rg">품목 · 12.10 09:15</span><h4>반도체 비중 51.8% 첫 돌파…‘단가의 시대’에서 ‘물량의 시대’로</h4></div><span class="gm">→</span></a>
+<a class="art gitem" href="articles/trade-7.html" data-open="trade-7"><div><span class="rg">품목 · 12.10 10:55</span><h4>바이어가 보는 장부…전통식품 수출기업의 성실경영</h4></div><span class="gm">→</span></a><a class="art gitem" href="articles/trade-1.html" data-open="trade-1"><div><span class="rg">수출입 · 12.10 09:40</span><h4>11월 수출 1,216억 달러 사상 최대…누적 1조 달러 세계 4번째</h4></div><span class="gm">→</span></a><a class="art gitem" href="articles/trade-2.html" data-open="trade-2"><div><span class="rg">품목 · 12.10 09:15</span><h4>반도체 비중 51.8% 첫 돌파…‘단가의 시대’에서 ‘물량의 시대’로</h4></div><span class="gm">→</span></a>
           <div class="statbox">
             <h3>TRADE NUMBERS</h3>
             <div class="r"><span>11월 수출</span><b>1,216억 달러</b></div>
@@ -437,10 +451,10 @@
       </div>
 
       <div class="grid2">
-<a class="art g2" href="#trade-9" data-open="trade-9"><img src="images/trade-9.jpg" alt="12월 초순 수출 377억 달러…10일 기준 역대 최대"><div><span class="kk">수출입</span><h3>12월 초순 수출 377억 달러…10일 기준 역대 최대</h3><p>관세청이 11일 발표한 12월 1~10일 수출은 377억 달러로 1년 전보다 83.4% 늘며 같은 기간 기준 역대 최대를 기록했다. 반도체가 181억 달러로 243.8% 증가하며 전체를 끌었고, 무역수지는 111억 달러 흑자다.</p><span class="by">류황렬 기자 · 12.12 08:00</span></div></a><a class="art g2" href="#trade-8" data-open="trade-8"><img src="images/trade-8.jpg" alt="CBAM 인증서·PPWR·EUDR…EU ‘겹규제’에 수출기업 비상"><div><span class="kk">통상·관세</span><h3>CBAM 인증서·PPWR·EUDR…EU ‘겹규제’에 수출기업 비상</h3><p>EU가 탄소국경조정제도 인증서 구매와 포장재 규정, 산림전용방지법을 잇달아 시행한다. 제품 전 주기에 걸친 규제로 중소 수출기업의 서류·인증 부담이 커지고 있다.</p><span class="by">류황렬 기자 · 12.11 08:40</span></div></a><a class="art g2" href="#trade-7" data-open="trade-7"><img src="images/trade-7.jpg" alt="바이어가 보는 장부…전통식품 수출기업의 성실경영"><div><span class="kk">품목</span><h3>바이어가 보는 장부…전통식품 수출기업의 성실경영</h3><p>수출 실사에서 회계 투명성은 신용의 문제다. 전통식품을 생산하며 수출 사업을 운영해온 칠갑농산이 인천지방국세청장 표창을 받았다.</p><span class="by">류황렬 기자 · 12.10 10:55</span></div></a>
-<a class="art g2" href="#trade-1" data-open="trade-1"><img src="images/trade-1.jpg" alt="11월 수출 1,216억 달러 사상 최대…누적 1조 달러 세계 4번째"><div><span class="kk">수출입</span><h3>11월 수출 1,216억 달러 사상 최대…누적 1조 달러 세계 4번째</h3><p>11월 수출이 1,216억4,000만 달러로 월 기준 역대 최대를 기록했다. 1~11월 누적 수출은 1조518억 달러로 사상 처음 1조 달러를 넘어섰다.</p><span class="by">류황렬 기자 · 12.10 09:40</span></div></a>
-<a class="art g2" href="#trade-2" data-open="trade-2"><img src="images/trade-2.jpg" alt="반도체 비중 51.8% 첫 돌파…‘단가의 시대’에서 ‘물량의 시대’로"><div><span class="kk">품목</span><h3>반도체 비중 51.8% 첫 돌파…‘단가의 시대’에서 ‘물량의 시대’로</h3><p>11월 반도체 수출이 629억8,000만 달러로 전체의 51.8%를 차지하며 사상 처음 50%를 넘었다. 내년에는 단가보다 물량이 수출을 이끌 전망이다.</p><span class="by">류황렬 기자 · 12.10 09:15</span></div></a>
-<a class="art g2" href="#trade-3" data-open="trade-3"><img src="images/trade-3.jpg" alt="대미 흑자 1,200억 달러…‘과잉생산 관세’ 25% 인상 카드"><div><span class="kk">통상·관세</span><h3>대미 흑자 1,200억 달러…‘과잉생산 관세’ 25% 인상 카드</h3><p>올해 대미 무역흑자가 1,200억 달러를 넘어서며 사상 최대를 기록했다. 미국이 과잉생산을 이유로 15% 관세를 부과한 가운데 25% 인상 가능성도 거론된다.</p><span class="by">류황렬 기자 · 12.10 08:55</span></div></a>
+<a class="art g2" href="articles/trade-9.html" data-open="trade-9"><img src="images/trade-9.jpg" alt="12월 초순 수출 377억 달러…10일 기준 역대 최대"><div><span class="kk">수출입</span><h3>12월 초순 수출 377억 달러…10일 기준 역대 최대</h3><p>관세청이 11일 발표한 12월 1~10일 수출은 377억 달러로 1년 전보다 83.4% 늘며 같은 기간 기준 역대 최대를 기록했다. 반도체가 181억 달러로 243.8% 증가하며 전체를 끌었고, 무역수지는 111억 달러 흑자다.</p><span class="by">류황렬 기자 · 12.12 08:00</span></div></a><a class="art g2" href="articles/trade-8.html" data-open="trade-8"><img src="images/trade-8.jpg" alt="CBAM 인증서·PPWR·EUDR…EU ‘겹규제’에 수출기업 비상"><div><span class="kk">통상·관세</span><h3>CBAM 인증서·PPWR·EUDR…EU ‘겹규제’에 수출기업 비상</h3><p>EU가 탄소국경조정제도 인증서 구매와 포장재 규정, 산림전용방지법을 잇달아 시행한다. 제품 전 주기에 걸친 규제로 중소 수출기업의 서류·인증 부담이 커지고 있다.</p><span class="by">류황렬 기자 · 12.11 08:40</span></div></a><a class="art g2" href="articles/trade-7.html" data-open="trade-7"><img src="images/trade-7.jpg" alt="바이어가 보는 장부…전통식품 수출기업의 성실경영"><div><span class="kk">품목</span><h3>바이어가 보는 장부…전통식품 수출기업의 성실경영</h3><p>수출 실사에서 회계 투명성은 신용의 문제다. 전통식품을 생산하며 수출 사업을 운영해온 칠갑농산이 인천지방국세청장 표창을 받았다.</p><span class="by">류황렬 기자 · 12.10 10:55</span></div></a>
+<a class="art g2" href="articles/trade-1.html" data-open="trade-1"><img src="images/trade-1.jpg" alt="11월 수출 1,216억 달러 사상 최대…누적 1조 달러 세계 4번째"><div><span class="kk">수출입</span><h3>11월 수출 1,216억 달러 사상 최대…누적 1조 달러 세계 4번째</h3><p>11월 수출이 1,216억4,000만 달러로 월 기준 역대 최대를 기록했다. 1~11월 누적 수출은 1조518억 달러로 사상 처음 1조 달러를 넘어섰다.</p><span class="by">류황렬 기자 · 12.10 09:40</span></div></a>
+<a class="art g2" href="articles/trade-2.html" data-open="trade-2"><img src="images/trade-2.jpg" alt="반도체 비중 51.8% 첫 돌파…‘단가의 시대’에서 ‘물량의 시대’로"><div><span class="kk">품목</span><h3>반도체 비중 51.8% 첫 돌파…‘단가의 시대’에서 ‘물량의 시대’로</h3><p>11월 반도체 수출이 629억8,000만 달러로 전체의 51.8%를 차지하며 사상 처음 50%를 넘었다. 내년에는 단가보다 물량이 수출을 이끌 전망이다.</p><span class="by">류황렬 기자 · 12.10 09:15</span></div></a>
+<a class="art g2" href="articles/trade-3.html" data-open="trade-3"><img src="images/trade-3.jpg" alt="대미 흑자 1,200억 달러…‘과잉생산 관세’ 25% 인상 카드"><div><span class="kk">통상·관세</span><h3>대미 흑자 1,200억 달러…‘과잉생산 관세’ 25% 인상 카드</h3><p>올해 대미 무역흑자가 1,200억 달러를 넘어서며 사상 최대를 기록했다. 미국이 과잉생산을 이유로 15% 관세를 부과한 가운데 25% 인상 가능성도 거론된다.</p><span class="by">류황렬 기자 · 12.10 08:55</span></div></a>
 
 
       </div>
@@ -470,6 +484,41 @@
   <button type="submit">제보 보내기</button>
   <div class="tip-msg"></div>
 </form>
+  </div>
+</section>
+
+<section class="allnews" id="all-articles">
+  <div class="wrap">
+    <h2>전체 기사 목록</h2>
+    <p class="an-sub">13건 · 기사 제목을 누르면 기사 원문 페이지로 이동합니다.</p>
+    <h3>통상·관세</h3>
+    <ul>
+      <li><a href="articles/trade-13.html">무역휴전 26일 남기고…희토류가 미중 회담의 열쇠로<span class="d">12.15</span></a></li>
+      <li><a href="articles/trade-12.html">김정관, 오늘 워싱턴행…‘15% 사수’와 ‘25% 여지’ 사이<span class="d">12.15</span></a></li>
+      <li><a href="articles/trade-11.html">G20 개막·미중 정상 15일 회동…무역휴전 연장이 韓 수출의 첫 변수<span class="d">12.14</span></a></li>
+      <li><a href="articles/trade-10.html">‘중국산 부품 세탁’ 압박…미, 표적관세 25% 여지 남겼다<span class="d">12.13</span></a></li>
+      <li><a href="articles/trade-8.html">CBAM 인증서·PPWR·EUDR…EU ‘겹규제’에 수출기업 비상<span class="d">12.11</span></a></li>
+      <li><a href="articles/trade-3.html">대미 흑자 1,200억 달러…‘과잉생산 관세’ 25% 인상 카드<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>수출입</h3>
+    <ul>
+      <li><a href="articles/trade-9.html">12월 초순 수출 377억 달러…10일 기준 역대 최대<span class="d">12.12</span></a></li>
+      <li><a href="articles/trade-1.html">11월 수출 1,216억 달러 사상 최대…누적 1조 달러 세계 4번째<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>품목</h3>
+    <ul>
+      <li><a href="articles/trade-7.html">바이어가 보는 장부…전통식품 수출기업의 성실경영<span class="d">12.10</span></a></li>
+      <li><a href="articles/trade-2.html">반도체 비중 51.8% 첫 돌파…‘단가의 시대’에서 ‘물량의 시대’로<span class="d">12.10</span></a></li>
+      <li><a href="articles/trade-5.html">K-소비재 500억 달러 눈앞…화장품·농식품이 끈다<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>지역</h3>
+    <ul>
+      <li><a href="articles/trade-4.html">대중 수출 306억 달러 첫 300억 돌파…아세안도 역대 최대<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>무역금융</h3>
+    <ul>
+      <li><a href="articles/trade-6.html">무역 2조 달러는 내년으로…‘반도체 없이 버티는 힘’ 과제<span class="d">12.10</span></a></li>
+    </ul>
   </div>
 </section>
 
@@ -589,7 +638,7 @@ function paintSection(cat) {
   document.getElementById("sec-count").textContent =
     list.length + (list.length === 1 ? " ARTICLE" : " ARTICLES");
   grid.innerHTML = list.map(a => (
-    '<a class="si art" href="#' + esc(a.id) + '" data-open="' + esc(a.id) + '">' +
+    '<a class="si art" href="articles/' + esc(a.id) + '.html" data-open="' + esc(a.id) + '">' +
       '<img src="' + esc(a.img) + '" alt="' + esc(a.title) + '">' +
       '<div><h3>' + esc(a.title) + '</h3><p>' + esc(a.summary) + '</p>' +
       '<span class="meta"><span class="by">' + esc(a.author) + '</span>' +
