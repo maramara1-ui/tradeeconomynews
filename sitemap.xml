@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://tradeeconomynews.co.kr/articles/trade-16.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-16.jpg</image:loc>
+      <image:title>EU CBAM 첫 연간 신고 2027년 9월 30일…영국도 내년 시행, 다운스트림 확대</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tradeeconomynews.co.kr/articles/trade-15.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
