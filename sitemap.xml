@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://tradeeconomynews.co.kr/articles/trade-19.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-19.jpg</image:loc>
+      <image:title>한·영 FTA 개선협정 &apos;조속 발효&apos; 합의…원산지·통관 조건 바뀐다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tradeeconomynews.co.kr/articles/trade-18.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
