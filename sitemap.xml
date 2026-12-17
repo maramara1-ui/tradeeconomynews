@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://tradeeconomynews.co.kr/articles/trade-20.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-20.jpg</image:loc>
+      <image:title>수출기업 &apos;내년 최대 위험은 중국 경쟁&apos;…미국 관세보다 두 배 높아</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tradeeconomynews.co.kr/articles/trade-19.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
