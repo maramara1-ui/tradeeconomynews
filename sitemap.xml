@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://tradeeconomynews.co.kr/articles/trade-22.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-22.jpg</image:loc>
+      <image:title>11월 자동차 수출 2.8% 줄어 62.3억 달러…친환경차는 23% 늘었다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tradeeconomynews.co.kr/articles/trade-21.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
