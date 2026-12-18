@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://tradeeconomynews.co.kr/articles/trade-24.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-24.jpg</image:loc>
+      <image:title>한·페루 &apos;경제협력 2.0&apos;…FTA 공동위 13년 만에 재가동, 조선협력 MOU</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tradeeconomynews.co.kr/articles/trade-23.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
