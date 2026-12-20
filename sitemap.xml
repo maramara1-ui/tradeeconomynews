@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://tradeeconomynews.co.kr/articles/trade-31.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-31.jpg</image:loc>
+      <image:title>&apos;관세 15%&apos; 넘어 &apos;무역적자&apos; 청구서…USTR 301조 최대 25% 여지</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tradeeconomynews.co.kr/articles/trade-30.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
