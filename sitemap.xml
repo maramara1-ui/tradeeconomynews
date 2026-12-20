@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://tradeeconomynews.co.kr/articles/trade-30.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-30.jpg</image:loc>
+      <image:title>내년 수출바우처 949억 원 역대 최대…21일부터 1차 모집</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tradeeconomynews.co.kr/articles/trade-29.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
