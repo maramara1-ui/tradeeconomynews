@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://tradeeconomynews.co.kr/articles/trade-46.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tradeeconomynews.co.kr/images/trade-46.jpg</image:loc>
+      <image:title>관세청 세관신고 웹 AI 해킹…86만 명 이름·여권번호 앞자리 유출</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tradeeconomynews.co.kr/articles/trade-45.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
